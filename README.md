@@ -21,4 +21,4 @@ I build internal tooling, CI/CD pipelines, and Infrastructure-as-Code to remove 
 * **Languages & Monitoring:** Python, Groovy, Ruby, SQL, Grafana, Prometheus
 
 ---
-[LinkedIn](www.linkedin.com/in/maxime-noel-110698170) · maximenoel18@gmail.com
+[LinkedIn](https://www.linkedin.com/in/maxime-noel-110698170) · maximenoel18@gmail.com
